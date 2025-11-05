@@ -1,0 +1,5 @@
+{
+  "name": "CFE Bill Extractor",
+  "description": "An application to upload CFE billing documents (JPG, PNG, PDF) and extract billing tables using Gemini. Users can then copy the extracted data or export it to a CSV file.",
+  "requestFramePermissions": []
+}
